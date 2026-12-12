@@ -1,5 +1,16 @@
 [
   {
+    "id": 46,
+    "store": "Shopee",
+    "title": "KIT 12 Peças de Utensílios Para Cozinha em Silicone e Bambu",
+    "original_price": "R$ 99,67",
+    "current_price": "R$ 26,91",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/9AQv06y1Mw",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-7rdx1-m1egwx31u1x61f",
+    "published_at": "2026-12-12T17:52:48.922966"
+  },
+  {
     "id": 45,
     "store": "Shopee",
     "title": "Cesto De Roupa Suja Bambu 72L Dobravel Organizador Forrado Banheiro 60cm Grande Cesto Retangular",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/1j2RFta",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_828936-MLB88748640584_082025-O.webp",
     "published_at": "2026-11-27T12:10:24.619248"
-  },
-  {
-    "id": 16,
-    "store": "Mercado Livre",
-    "title": "Smartwatch HUAWEI Band 10 Caixa de Polímeros Duráveis Análise do Sono em Nível Profissional Assistente de Bem-estar Emocional Relógio Smartwatch Compatível com Android e iOS Preto",
-    "original_price": "R$ 215",
-    "current_price": "R$ 164,43",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/2ojTtvm",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-O.webp",
-    "published_at": "2026-11-27T12:09:02.231746"
   }
 ]
