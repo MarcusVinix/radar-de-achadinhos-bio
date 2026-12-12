@@ -1,5 +1,16 @@
 [
   {
+    "id": 55,
+    "store": "Shopee",
+    "title": "Espelho Orgânico 120X50cm e 95x40cm Lapidado Moderno Grande Forms C/ SUPORTE ou LED TOUCH (FORM SUPORTE) OU LED",
+    "original_price": "R$ 139,77",
+    "current_price": "R$ 129,99",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/AAJSGl1QhD",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820ll-mslrmo2fppfq1b",
+    "published_at": "2026-12-12T18:37:49.633390"
+  },
+  {
     "id": 54,
     "store": "Shopee",
     "title": "Jogo de Facas de Cozinha 8 Peças Genebra Corte Navalha Antiaderente Premium",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://s.shopee.com.br/7KzGcfLv2o",
     "image_url": "https://cf.shopee.com.br/file/br-11134207-820lv-mqhng85hlxxcfc",
     "published_at": "2026-12-12T16:12:47.018821"
-  },
-  {
-    "id": 25,
-    "store": "Shopee",
-    "title": "Fone de Ouvido Sem Fio Com Cancelamento De Ruído Bluetooth Pop-Up",
-    "original_price": "R$ 200,95",
-    "current_price": "R$ 38,18",
-    "coupon": "",
-    "affiliate_url": "https://s.shopee.com.br/7pvXDaK11t",
-    "image_url": "https://cf.shopee.com.br/file/sg-11134201-7rffm-m4f5wo6pi7mjaa",
-    "published_at": "2026-12-12T16:07:47.417453"
   }
 ]
