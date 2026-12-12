@@ -1,5 +1,16 @@
 [
   {
+    "id": 43,
+    "store": "Shopee",
+    "title": "Kit calças jeans masculina skinny com elastano original direto da fabrica NF",
+    "original_price": "R$ 230,49",
+    "current_price": "R$ 135,99",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/8po4bUzI2q",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8k6ynton21d33",
+    "published_at": "2026-12-12T17:37:48.663424"
+  },
+  {
     "id": 42,
     "store": "Shopee",
     "title": "Garrafa Inox Térmica 350ML/600ML/800ML/1000ML Com Capinha Protetora De Silicone Antiderrapante",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/1gCys8K",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_908756-MLA117835115873_092026-O.webp",
     "published_at": "2026-11-22T20:39:47.248255"
-  },
-  {
-    "id": 12,
-    "store": "Mercado Livre",
-    "title": "iPhone 16e (128 GB) - Branco - Distribuidor Autorizado",
-    "original_price": "R$ 5.799",
-    "current_price": "R$ 3.099",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/2vHxeJC",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_938094-MLA96869129517_102025-O.webp",
-    "published_at": "2026-11-21T15:59:56.666963"
   }
 ]
