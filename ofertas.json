@@ -1,5 +1,16 @@
 [
   {
+    "id": 51,
+    "store": "Shopee",
+    "title": "Regata Top/cropped  Femenina Canelada Moda Gringa Gym Lisa",
+    "original_price": "R$ 35,00",
+    "current_price": "R$ 18,90",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/AAJSBwuDLE",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-82598-msd24o09f9q9da",
+    "published_at": "2026-12-12T18:17:49.116849"
+  },
+  {
     "id": 50,
     "store": "Shopee",
     "title": "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Recarregável",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://s.shopee.com.br/20xk2s5PL0",
     "image_url": "https://cf.shopee.com.br/file/br-11134207-820l7-mwblzncd45xc0a",
     "published_at": "2026-12-12T15:58:59.077516"
-  },
-  {
-    "id": 21,
-    "store": "Shopee",
-    "title": "Parafusadeira Furadeira 1X Bateria 25V Nakasaki Sem Fio Profissional Kit Completo com Maleta",
-    "original_price": "R$ 299,97",
-    "current_price": "R$ 95,99",
-    "coupon": "",
-    "affiliate_url": "https://s.shopee.com.br/2Vu0dn3VK5",
-    "image_url": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
-    "published_at": "2026-12-12T15:54:12.840041"
   }
 ]
