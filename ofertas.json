@@ -1,5 +1,16 @@
 [
   {
+    "id": 56,
+    "store": "Shopee",
+    "title": "Árvore de Natal 1,50cm 400 Galhos Pinheiro Verde Resistente Desmontável Pé de Ferro e Plástico",
+    "original_price": "",
+    "current_price": "R$ 84,90",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/8VBEHh7m4v",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820lh-msn53tgvj952b7",
+    "published_at": "2026-12-12T18:42:50.455390"
+  },
+  {
     "id": 55,
     "store": "Shopee",
     "title": "Espelho Orgânico 120X50cm e 95x40cm Lapidado Moderno Grande Forms C/ SUPORTE ou LED TOUCH (FORM SUPORTE) OU LED",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://s.shopee.com.br/7VIgoyLHhr",
     "image_url": "https://cf.shopee.com.br/file/br-11134207-820m5-mt00jk3e0eme7b",
     "published_at": "2026-12-12T16:17:46.918551"
-  },
-  {
-    "id": 26,
-    "store": "Shopee",
-    "title": "Kit Shampoo V-Floc Cera Tok Final Sintra Fast Intense Vonixx",
-    "original_price": "",
-    "current_price": "R$ 157,92",
-    "coupon": "",
-    "affiliate_url": "https://s.shopee.com.br/7KzGcfLv2o",
-    "image_url": "https://cf.shopee.com.br/file/br-11134207-820lv-mqhng85hlxxcfc",
-    "published_at": "2026-12-12T16:12:47.018821"
   }
 ]
