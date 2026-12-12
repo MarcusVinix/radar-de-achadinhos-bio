@@ -1,5 +1,16 @@
 [
   {
+    "id": 52,
+    "store": "Shopee",
+    "title": "Mouse Gamer com Fio RGB Estilo Cyberpunk 16000 DPI 7 Botõe",
+    "original_price": "R$ 59,74",
+    "current_price": "R$ 48,99",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/907UraIw8V",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-7rdxg-mdl2zjrdhowl72",
+    "published_at": "2026-12-12T18:22:50.485941"
+  },
+  {
     "id": 51,
     "store": "Shopee",
     "title": "Regata Top/cropped  Femenina Canelada Moda Gringa Gym Lisa",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://s.shopee.com.br/2BHAFB4m03",
     "image_url": "https://cf.shopee.com.br/file/br-11134207-820l8-ms0du9lcw8p1d3",
     "published_at": "2026-12-12T16:00:02.148775"
-  },
-  {
-    "id": 22,
-    "store": "Shopee",
-    "title": "Kit Estética Automotiva Vonixx V-Floc Tok Final Intense 240ml Pneu Pretinho Pano Pincel E Aplicador",
-    "original_price": "R$ 129,88",
-    "current_price": "R$ 88,32",
-    "coupon": "",
-    "affiliate_url": "https://s.shopee.com.br/20xk2s5PL0",
-    "image_url": "https://cf.shopee.com.br/file/br-11134207-820l7-mwblzncd45xc0a",
-    "published_at": "2026-12-12T15:58:59.077516"
   }
 ]
