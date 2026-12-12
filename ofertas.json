@@ -1,5 +1,16 @@
 [
   {
+    "id": 37,
+    "store": "Shopee",
+    "title": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas Completa Reversível Soquetes Maleta",
+    "original_price": "R$ 130,00",
+    "current_price": "R$ 29,90",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/BW6E8ZD7s",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-82584-mwauxip4v2to7e",
+    "published_at": "2026-12-12T17:07:47.836825"
+  },
+  {
     "id": 36,
     "store": "Shopee",
     "title": "Creatina Monohidratada - Growth Supplements - Sem sabor em pó",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/2HB2RFA",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_756719-MLA92558518158_092025-O.webp",
     "published_at": "2026-11-21T14:15:28.565646"
-  },
-  {
-    "id": 5,
-    "store": "Mercado Livre",
-    "title": "Console PlayStation5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
-    "original_price": "R$ 5.099",
-    "current_price": "R$ 4.844",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/2HB2RFA",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_756719-MLA92558518158_092025-O.webp",
-    "published_at": "2026-11-21T14:13:05.958024"
   }
 ]
