@@ -1,5 +1,16 @@
 [
   {
+    "id": 50,
+    "store": "Shopee",
+    "title": "Fones de ouvido sem fio Bluetooth compactos Xiaomi Redmi Airdots com Estojo Recarregável",
+    "original_price": "R$ 55,05",
+    "current_price": "R$ 21,47",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/8Kro0a1C3r",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820la-mltkawis4qo439",
+    "published_at": "2026-12-12T18:12:48.723751"
+  },
+  {
     "id": 49,
     "store": "Shopee",
     "title": "Petisqueira de Natal Madeira Pinus Tábua de Frios Mesa Posta Petiscos Gorro Presente Pinheiro Estrela",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://s.shopee.com.br/2Vu0dn3VK5",
     "image_url": "https://cf.shopee.com.br/file/br-11134207-820m5-mv3iib53t4owb4",
     "published_at": "2026-12-12T15:54:12.840041"
-  },
-  {
-    "id": 20,
-    "store": "Shopee",
-    "title": "Achadinho especial na Shopee",
-    "original_price": "",
-    "current_price": "",
-    "coupon": "",
-    "affiliate_url": "https://s.shopee.com.br/8KrPrtme2z",
-    "image_url": "",
-    "published_at": "2026-11-27T14:14:13.361054"
   }
 ]
