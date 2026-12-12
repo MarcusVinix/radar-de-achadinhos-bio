@@ -1,5 +1,16 @@
 [
   {
+    "id": 36,
+    "store": "Shopee",
+    "title": "Creatina Monohidratada - Growth Supplements - Sem sabor em pó",
+    "original_price": "R$ 37,82",
+    "current_price": "R$ 32,90",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/115DDfW2R1",
+    "image_url": "https://cf.shopee.com.br/file/sg-11134201-8259o-msdjsuyzmzgod8",
+    "published_at": "2026-12-12T17:02:48.343867"
+  },
+  {
     "id": 35,
     "store": "Shopee",
     "title": "Kit 3 peças Cropped Canelado Algodão Manga Curta",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/2HB2RFA",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_756719-MLA92558518158_092025-O.webp",
     "published_at": "2026-11-21T14:13:05.958024"
-  },
-  {
-    "id": 1,
-    "store": "Amazon",
-    "title": "Amazon.com.br",
-    "original_price": "",
-    "current_price": "",
-    "coupon": "",
-    "affiliate_url": "https://www.amazon.com.br/Trono-vidro-Rainha-Sombras-especial/dp/6559813576?pd_rd_w=ABJLh&content-id=amzn1.sym.10e1a731-ef21-44ba-ab30-59693479f947&pf_rd_p=10e1a731-ef21-44ba-ab30-59693479f947&pf_rd_r=1JBHTKT6WJFQ841Y8J23&pd_rd_wg=yziVm&pd_rd_r=ddf0b562-11ea-4be8-b97e-87bb638dce3a&pd_rd_i=6559813576&ref_=mtech_bf_wd_p13n_6559813576&th=1",
-    "image_url": "",
-    "published_at": "2026-11-21T13:29:35.871603"
   }
 ]
