@@ -1,5 +1,16 @@
 [
   {
+    "id": 40,
+    "store": "Shopee",
+    "title": "Espelho Flame Com Moldura Em Couro Orgânico Hall Sala Closet Quarto Luxo",
+    "original_price": "R$ 275,00",
+    "current_price": "R$ 44,00",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/2BHAboRb4K",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820m8-ms35tbxdrqiu49",
+    "published_at": "2026-12-12T17:22:48.675610"
+  },
+  {
     "id": 39,
     "store": "Shopee",
     "title": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/2HB2RFA",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_756719-MLA92558518158_092025-O.webp",
     "published_at": "2026-11-21T15:29:09.354818"
-  },
-  {
-    "id": 9,
-    "store": "Mercado Livre",
-    "title": "Pisca Pisca Cordão Cores De Natal 100 Led 8 Função 10 Metros Fio Verde Colorido 127v",
-    "original_price": "R$ 39 , 99",
-    "current_price": "R$ 19,39",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/13ud7VQ",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_808402-MLB94990819417_102025-O.webp",
-    "published_at": "2026-11-21T15:22:55.180943"
   }
 ]
