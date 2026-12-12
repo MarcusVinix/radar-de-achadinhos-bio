@@ -1,5 +1,16 @@
 [
   {
+    "id": 42,
+    "store": "Shopee",
+    "title": "Garrafa Inox Térmica 350ML/600ML/800ML/1000ML Com Capinha Protetora De Silicone Antiderrapante",
+    "original_price": "R$ 66,65",
+    "current_price": "R$ 31,99",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/70MQQ86GlT",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820m5-mszzd86e3ocn17",
+    "published_at": "2026-12-12T17:32:48.791577"
+  },
+  {
     "id": 41,
     "store": "Shopee",
     "title": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/2vHxeJC",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_938094-MLA96869129517_102025-O.webp",
     "published_at": "2026-11-21T15:59:56.666963"
-  },
-  {
-    "id": 11,
-    "store": "Mercado Livre",
-    "title": "Patinete Elétrico Adulto Xm068 Dobrável Com Aplicativo Preto",
-    "original_price": "R$ 1.899",
-    "current_price": "R$ 1.462",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/1STCEJG",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_727452-MLB120205117017_102026-O.webp",
-    "published_at": "2026-11-21T15:38:19.142112"
   }
 ]
