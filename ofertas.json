@@ -1,5 +1,16 @@
 [
   {
+    "id": 47,
+    "store": "Shopee",
+    "title": "I12s tws/ I13/ PRO 4 Fone de ouvido Sem Fio Portátil 5.0 FoneBbluetooth",
+    "original_price": "R$ 24,04",
+    "current_price": "R$ 18,99",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/907Unnyehv",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-lw5xs4annqnp52",
+    "published_at": "2026-12-12T17:57:48.861078"
+  },
+  {
     "id": 46,
     "store": "Shopee",
     "title": "KIT 12 Peças de Utensílios Para Cozinha em Silicone e Bambu",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/1HfdZ91",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_725862-MLA115099191269_072026-O.webp",
     "published_at": "2026-11-27T12:11:46.543676"
-  },
-  {
-    "id": 17,
-    "store": "Mercado Livre",
-    "title": "Projetor Portátil 4k Hd Android 11.0 Smart Wifi 5g Bluetooth Branco 127/220v",
-    "original_price": "R$ 349 , 90",
-    "current_price": "R$ 165,51",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/1j2RFta",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_828936-MLB88748640584_082025-O.webp",
-    "published_at": "2026-11-27T12:10:24.619248"
   }
 ]
