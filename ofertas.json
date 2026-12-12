@@ -1,5 +1,16 @@
 [
   {
+    "id": 39,
+    "store": "Shopee",
+    "title": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
+    "original_price": "R$ 39,30",
+    "current_price": "R$ 25,15",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/W8wckXwRy",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
+    "published_at": "2026-12-12T17:17:47.949615"
+  },
+  {
     "id": 38,
     "store": "Shopee",
     "title": "Jogo 2/4/6 Taças 340Ml Vidro Diamond Bico Jaca Abacaxi Conjunto Taça Para Água Vinho Tinto Suco Diamante Mesa Posta",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/13ud7VQ",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_808402-MLB94990819417_102025-O.webp",
     "published_at": "2026-11-21T15:22:55.180943"
-  },
-  {
-    "id": 7,
-    "store": "Mercado Livre",
-    "title": "Tênis Fila Academia Corrida Caminhada Macio Pronta Entrega Fila Preto Branco 40 Br",
-    "original_price": "R$ 332 , 90",
-    "current_price": "R$ 99,87",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/29dGYr1",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_994518-MLB118865581852_102026-O.webp",
-    "published_at": "2026-11-21T14:46:15.454487"
   }
 ]
