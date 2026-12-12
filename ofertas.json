@@ -1,5 +1,16 @@
 [
   {
+    "id": 49,
+    "store": "Shopee",
+    "title": "Petisqueira de Natal Madeira Pinus Tábua de Frios Mesa Posta Petiscos Gorro Presente Pinheiro Estrela",
+    "original_price": "R$ 35,07",
+    "current_price": "R$ 24,90",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/8VBECt0Yis",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820l5-mtfmz1rnlou811",
+    "published_at": "2026-12-12T18:07:48.892634"
+  },
+  {
     "id": 48,
     "store": "Shopee",
     "title": "Kit 3 Camisas Masculinas 100% Algodão Premium Camiseta Moda Casual Paris Moda Verão Saida de fabrica",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://s.shopee.com.br/8KrPrtme2z",
     "image_url": "",
     "published_at": "2026-11-27T14:14:13.361054"
-  },
-  {
-    "id": 19,
-    "store": "Mercado Livre",
-    "title": "Robô Aspirador Passa Pano Redroad R11 Inteligente Automático Com Mapeamento Wi-Fi Estação Autolimpante 3 Em 1",
-    "original_price": "R$ 1.999",
-    "current_price": "R$ 1.305",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/1Httvnr",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_632691-MLA113719283065_062026-O.webp",
-    "published_at": "2026-11-27T12:13:25.912506"
   }
 ]
