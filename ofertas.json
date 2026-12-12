@@ -1,5 +1,16 @@
 [
   {
+    "id": 38,
+    "store": "Shopee",
+    "title": "Jogo 2/4/6 Taças 340Ml Vidro Diamond Bico Jaca Abacaxi Conjunto Taça Para Água Vinho Tinto Suco Diamante Mesa Posta",
+    "original_price": "R$ 49,71",
+    "current_price": "R$ 18,89",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/1Cg1pZqSr",
+    "image_url": "https://cf.shopee.com.br/file/br-11134207-820lp-mldnylumwikm80",
+    "published_at": "2026-12-12T17:12:48.047924"
+  },
+  {
     "id": 37,
     "store": "Shopee",
     "title": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas Completa Reversível Soquetes Maleta",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://meli.la/29dGYr1",
     "image_url": "https://http2.mlstatic.com/D_NQ_NP_994518-MLB118865581852_102026-O.webp",
     "published_at": "2026-11-21T14:46:15.454487"
-  },
-  {
-    "id": 6,
-    "store": "Mercado Livre",
-    "title": "Console PlayStation5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
-    "original_price": "R$ 5.099",
-    "current_price": "R$ 4.844",
-    "coupon": "",
-    "affiliate_url": "https://meli.la/2HB2RFA",
-    "image_url": "https://http2.mlstatic.com/D_NQ_NP_756719-MLA92558518158_092025-O.webp",
-    "published_at": "2026-11-21T14:15:28.565646"
   }
 ]
