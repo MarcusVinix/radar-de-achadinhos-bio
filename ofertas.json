@@ -1,5 +1,16 @@
 [
   {
+    "id": 57,
+    "store": "Shopee",
+    "title": "Lançamento Smart Watch com Tela Infinita e Duas Pulseiras Estilo e Tecnologia Masculino e Feminino",
+    "original_price": "R$ 71,41",
+    "current_price": "R$ 34,99",
+    "coupon": "",
+    "affiliate_url": "https://s.shopee.com.br/9AQvM04EEF",
+    "image_url": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m92pfyfsgsdu73",
+    "published_at": "2026-12-12T22:46:32.388484"
+  },
+  {
     "id": 56,
     "store": "Shopee",
     "title": "Árvore de Natal 1,50cm 400 Galhos Pinheiro Verde Resistente Desmontável Pé de Ferro e Plástico",
@@ -317,16 +328,5 @@
     "affiliate_url": "https://s.shopee.com.br/70MQE3NBim",
     "image_url": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28",
     "published_at": "2026-12-12T16:22:47.794105"
-  },
-  {
-    "id": 27,
-    "store": "Shopee",
-    "title": "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante",
-    "original_price": "R$ 69,54",
-    "current_price": "R$ 31,99",
-    "coupon": "",
-    "affiliate_url": "https://s.shopee.com.br/7VIgoyLHhr",
-    "image_url": "https://cf.shopee.com.br/file/br-11134207-820m5-mt00jk3e0eme7b",
-    "published_at": "2026-12-12T16:17:46.918551"
   }
 ]
