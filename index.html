@@ -164,6 +164,38 @@
       color: var(--muted);
     }
 
+    .head-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .refresh-btn {
+      border: 1px solid var(--card-border);
+      background: var(--card);
+      color: var(--text);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .refresh-btn:hover {
+      border-color: var(--orange);
+      background: rgba(255, 107, 43, 0.18);
+    }
+
+    .discount-badge {
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: #071224;
+      background: var(--amber);
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+
     /* Search + Store Filter */
     .search-box {
       width: 100%;
@@ -337,7 +369,10 @@
     <section>
       <div class="section-head">
         <h2>🔥 Achadinhos Recentes</h2>
-        <span id="offer-count"></span>
+        <div class="head-right">
+          <span id="offer-count"></span>
+          <button type="button" id="refresh-btn" class="refresh-btn" title="Atualizar ofertas">🔄 Atualizar</button>
+        </div>
       </div>
     </section>
 
@@ -366,6 +401,7 @@
     </footer>
   </main>
 
+  <script src="config.js"></script>
   <script>
     let allOffers = [];
     let activeStore = "ALL";
@@ -376,6 +412,31 @@
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;");
+    }
+
+    function parseBrl(val) {
+      if (!val) return 0;
+      let cleaned = String(val).replace(/[^\d.,]/g, "");
+      if (!cleaned) return 0;
+      if (cleaned.includes(",") && cleaned.includes(".")) {
+        cleaned = cleaned.replace(/\./g, "").replace(",", ".");
+      } else if (cleaned.includes(",")) {
+        cleaned = cleaned.replace(",", ".");
+      }
+      const num = parseFloat(cleaned);
+      return Number.isFinite(num) && num > 0 ? num : 0;
+    }
+
+    function getDiscountBadge(oldStr, nowStr) {
+      const oldVal = parseBrl(oldStr);
+      const nowVal = parseBrl(nowStr);
+      if (oldVal > nowVal && nowVal > 0) {
+        const pct = Math.round((1 - nowVal / oldVal) * 100);
+        if (pct >= 5 && pct <= 95) {
+          return `<span class="discount-badge">-${pct}% OFF</span>`;
+        }
+      }
+      return "";
     }
 
     function renderOffers() {
@@ -400,6 +461,7 @@
         const img = o.image_url && o.image_url.startsWith("http") ? escapeHtml(o.image_url) : "avatar.jpg";
         const oldPrice = o.original_price ? `<span class="price-old">De ${escapeHtml(o.original_price)}</span>` : "";
         const nowPrice = o.current_price ? `<span class="price-now">${escapeHtml(o.current_price)}</span>` : `<span class="price-now">Ver oferta</span>`;
+        const discount = getDiscountBadge(o.original_price, o.current_price);
         const coupon = o.coupon ? `<span class="coupon-tag">🎟️ ${escapeHtml(o.coupon)}</span>` : "";
 
         return `
@@ -411,6 +473,7 @@
               <div class="offer-prices">
                 ${oldPrice}
                 ${nowPrice}
+                ${discount}
                 ${coupon}
               </div>
             </div>
@@ -419,7 +482,50 @@
       }).join("");
     }
 
+    async function loadOffers() {
+      const btn = document.getElementById("refresh-btn");
+      if (btn) btn.textContent = "⏳ Atualizando...";
+
+      const cfg = window.SUPABASE_CONFIG || {};
+      const sbUrl = String(cfg.url || "").trim().replace(/\/+$/, "");
+      const sbKey = String(cfg.anonKey || "").trim();
+
+      if (sbUrl && sbKey) {
+        try {
+          const resp = await fetch(
+            `${sbUrl}/rest/v1/offers?select=*&order=published_at.desc,id.desc&limit=50`,
+            {
+              headers: {
+                apikey: sbKey,
+                Authorization: `Bearer ${sbKey}`,
+              },
+            }
+          );
+          if (resp.ok) {
+            const data = await resp.json();
+            allOffers = Array.isArray(data) ? data : [];
+            renderOffers();
+            if (btn) btn.textContent = "🔄 Atualizar";
+            return;
+          }
+        } catch (_err) {
+          // Fallback para ofertas.json caso o Supabase nao responda
+        }
+      }
+
+      try {
+        const resp = await fetch("ofertas.json?v=" + Date.now());
+        const data = await resp.json();
+        allOffers = Array.isArray(data) ? data : [];
+      } catch (_err) {
+        allOffers = [];
+      }
+      renderOffers();
+      if (btn) btn.textContent = "🔄 Atualizar";
+    }
+
     document.getElementById("search").addEventListener("input", renderOffers);
+    document.getElementById("refresh-btn").addEventListener("click", loadOffers);
     document.getElementById("filters").addEventListener("click", (e) => {
       const btn = e.target.closest(".chip");
       if (!btn) return;
@@ -429,16 +535,7 @@
       renderOffers();
     });
 
-    fetch("ofertas.json?v=" + Date.now())
-      .then((r) => r.json())
-      .then((data) => {
-        allOffers = Array.isArray(data) ? data : [];
-        renderOffers();
-      })
-      .catch(() => {
-        allOffers = [];
-        renderOffers();
-      });
+    loadOffers();
   </script>
 </body>
 </html>
